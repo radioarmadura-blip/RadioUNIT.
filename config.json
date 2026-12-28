@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28T15:05:00-06:00",
+  "brand": {
+    "name": "RADIO UNIT",
+    "slogan": "Una sola fe, una sola voz, una sola conexión.",
+    "logoUrl": "https://i.postimg.cc/BQnT2YKn/unnamed-modified.png",
+    "backgroundUrl": ""
+  },
+  "stream": {
+    "url": "https://stream.zeno.fm/ix1tdnufcj5vv",
+    "liveLabel": "EN VIVO",
+    "currentShow": "Conexión Unit",
+    "host": "Cabina RADIO UNIT",
+    "schedule": "24/7",
+    "baseListeners": 1509023
+  },
+  "verse": {
+    "reference": "Salmos 46:1",
+    "text": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones."
+  },
+  "devotional": {
+    "title": "Firme en medio de la tormenta",
+    "author": "Equipo RADIO UNIT",
+    "body": "Hoy su presencia sostiene tu casa y renueva tus fuerzas."
+  },
+  "schedule": [],
+  "podcasts": [],
+  "prayersPublic": [],
+  "communityPosts": []
+}
